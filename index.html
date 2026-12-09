@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jayrod Rabadon | Power BI Developer</title>
+<meta name="description" content="Portfolio of Jayrod Rabadon, Power BI and business intelligence developer with 10+ years in sales operations analytics.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0E1A2B;--surface:#15263D;--line:#243A57;--text:#E8EEF6;--muted:#9FB1C7;--teal:#2EC4B6;--amber:#F2B632;
+font-family:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{padding:64px 0 48px;border-bottom:1px solid var(--line)}
+h1{font-size:clamp(2.2rem,6vw,3.6rem);font-weight:700;letter-spacing:-.02em;line-height:1.1}
+.role{color:var(--teal);font-size:1.15rem;font-weight:500;margin-top:10px}
+.pitch{max-width:62ch;color:var(--muted);margin-top:18px;font-size:1.05rem}
+.contact{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.btn{display:inline-block;padding:11px 18px;border-radius:6px;border:1px solid var(--line);text-decoration:none;font-weight:500;font-size:.95rem;background:var(--surface)}
+.btn:hover{border-color:var(--teal)}
+.btn.primary{background:var(--amber);color:#1a1405;border-color:var(--amber);font-weight:600}
+.btn.primary:hover{filter:brightness(1.08)}
+section{padding:56px 0;border-bottom:1px solid var(--line)}
+h2{font-size:1.6rem;font-weight:600;letter-spacing:-.01em;margin-bottom:6px}
+.sub{color:var(--muted);margin-bottom:28px;max-width:62ch}
+.offer{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.offer div{background:var(--surface);border-left:3px solid var(--teal);padding:18px 18px 16px;border-radius:0 8px 8px 0}
+.offer h3{font-size:1rem;font-weight:600;margin-bottom:4px}
+.offer p{color:var(--muted);font-size:.93rem}
+.dash{padding:36px 0 8px}
+.dash + .dash{border-top:1px solid var(--line);margin-top:28px}
+.dash h3{font-size:1.3rem;font-weight:600}
+.dash p.desc{color:var(--muted);max-width:68ch;margin:4px 0 16px}
+.frame{position:relative;width:100%;background:var(--surface);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.jobs{display:grid;gap:0}
+.job{display:grid;grid-template-columns:170px 1fr;gap:8px 24px;padding:18px 0;border-top:1px solid var(--line)}
+.job:first-child{border-top:0;padding-top:0}
+.when{color:var(--teal);font-size:.92rem;font-weight:500}
+.job h3{font-size:1.05rem;font-weight:600}
+.job p{color:var(--muted);font-size:.95rem;max-width:64ch}
+.skills{display:flex;flex-wrap:wrap;gap:8px}
+.skills span{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:.9rem}
+footer{padding:28px 0 40px;color:var(--muted);font-size:.85rem}
+@media (max-width:640px){header{padding-top:44px}.job{grid-template-columns:1fr;gap:2px}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <h1>Jayrod Rabadon</h1>
+    <p class="role">Power BI Developer · Business Intelligence</p>
+    <p class="pitch">I turn complex sales and finance data into dashboards that leaders actually use to make decisions. Over 10 years in sales operations analytics, building BI in Power BI and ThoughtSpot.</p>
+    <div class="contact">
+      <a class="btn primary" href="mailto:jayrodrabadon26@gmail.com">Email me</a>
+      <a class="btn" href="https://www.linkedin.com/in/jayrodrabadon/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="tel:+639989635857">+63 998 963 5857</a>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>What I can build for you</h2>
+    <p class="sub">The dashboards below are interactive. Filter and click through them.</p>
+    <div class="offer">
+      <div><h3>Sales and revenue dashboards</h3><p>KPI views, trends and drill-downs for sales leaders and managers.</p></div>
+      <div><h3>Data modeling and DAX</h3><p>Clean models and custom measures built on Power Query and Power Pivot.</p></div>
+      <div><h3>SQL and multi-source data</h3><p>Snowflake, MySQL, Excel and Salesforce combined into one reliable view.</p></div>
+      <div><h3>Automation and governance</h3><p>Scheduled reports, secure access, performance tuning and end-user training.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <h2>Dashboards</h2>
+    <p class="sub">Built on sample data. Best viewed on a larger screen.</p>
+    <div id="dashboards"></div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <p class="sub">Two decades in operations and analytics, focused on BI since 2015.</p>
+    <div class="jobs">
+      <div class="job"><div class="when">Dec 2022 – Nov 2024</div><div><h3>Business Intelligence Developer, The Credit Pros</h3><p>Designed and built Power BI and ThoughtSpot reports for sales and leadership teams. Handled data integration, modeling, performance tuning, security and end-user training.</p></div></div>
+      <div class="job"><div class="when">May 2021 – Dec 2022</div><div><h3>Assistant Manager, Business Controllership, Everise</h3><p>Moved financial reporting into Power BI, covering KPI monitoring, budget and variance analysis, and data controls.</p></div></div>
+      <div class="job"><div class="when">2015 – 2021</div><div><h3>Data Analyst to Team Supervisor, Realpage</h3><p>Built sales dashboards for US sales teams, then led Sales Analytics and Master Data Management teams.</p></div></div>
+      <div class="job"><div class="when">2005 – 2015</div><div><h3>Process Expert, Maersk Global Services Center</h3><p>Supply chain and freight forwarding operations, including Excel tools, SOPs and data quality.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2>Skills and tools</h2>
+    <p class="sub">What I use day to day.</p>
+    <div class="skills">
+      <span>Power BI</span><span>DAX</span><span>Power Query</span><span>Power Pivot</span><span>Advanced Excel</span><span>SQL (Snowflake, MySQL)</span><span>ThoughtSpot</span><span>Salesforce</span><span>Report automation</span><span>Data analysis</span><span>BI best practices</span><span>Continuous improvement</span>
+    </div>
+  </div>
+</section>
+
+<section style="border-bottom:0">
+  <div class="wrap">
+    <h2>Need a dashboard for your team?</h2>
+    <p class="sub">Tell me about your data and the decisions it should support.</p>
+    <div class="contact" style="margin-top:0">
+      <a class="btn primary" href="mailto:jayrodrabadon26@gmail.com">jayrodrabadon26@gmail.com</a>
+      <a class="btn" href="https://www.linkedin.com/in/jayrodrabadon/" target="_blank" rel="noopener">Connect on LinkedIn</a>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap">© Jayrod Rabadon. Dashboards use sample data only.</div></footer>
+
+<script>
+/* Add or edit dashboards here. A dashboard with an empty "src" stays hidden.
+   ratio = width / height from the Power BI embed code. */
+const DASHBOARDS = [
+  { title: "Genre Value Tracker Dashboard", desc: "Interactive Power BI report. Use the filters and visuals to explore the data.", ratio: 600/486,
+    src: "https://app.powerbi.com/view?r=eyJrIjoiMzVhYjZkNzAtOGE2MS00Njk2LTg5YzgtZTQyZTJjY2NhOTJkIiwidCI6ImU0YTU3ZTA5LWVlN2ItNDY2MC04NTdkLTI3Y2NiMTQ2ZDYzNCIsImMiOjEwfQ%3D%3D" },
+  { title: "Revenue Analysis Portfolio", desc: "Interactive Power BI report. Use the filters and visuals to explore the data.", ratio: 600/373.5,
+    src: "https://app.powerbi.com/view?r=eyJrIjoiODE5NjUxYzEtOGFhYi00OWJmLWFmMGYtNWVlOWYzOWI3N2IzIiwidCI6ImU0YTU3ZTA5LWVlN2ItNDY2MC04NTdkLTI3Y2NiMTQ2ZDYzNCIsImMiOjEwfQ%3D%3D" },
+  { title: "Financial Board", desc: "Interactive Power BI report. Use the filters and visuals to explore the data.", ratio: 600/373.5,
+    src: "https://app.powerbi.com/view?r=eyJrIjoiYzRiYjc3OTktZTViYS00OWI2LWE3ZmMtNmVhNDgyNjJmMGM1IiwidCI6ImU0YTU3ZTA5LWVlN2ItNDY2MC04NTdkLTI3Y2NiMTQ2ZDYzNCIsImMiOjEwfQ%3D%3D" },
+  { title: "Dashboard 4 title", desc: "One or two sentences on the business question this dashboard answers.", ratio: 600/373.5,
+    src: "" }
+];
+
+var root = document.getElementById("dashboards");
+DASHBOARDS.forEach(function (d) {
+  if (!d.src || d.src.indexOf("https://") !== 0) return;
+  var a = document.createElement("article"); a.className = "dash";
+  var h = document.createElement("h3"); h.textContent = d.title;
+  var p = document.createElement("p"); p.className = "desc"; p.textContent = d.desc;
+  var box = document.createElement("div"); box.className = "frame"; box.style.aspectRatio = String(d.ratio);
+  var f = document.createElement("iframe");
+  f.src = d.src; f.title = d.title + " (Power BI)"; f.loading = "lazy"; f.allowFullscreen = true;
+  box.appendChild(f); a.append(h, p, box); root.appendChild(a);
+});
+</script>
+</body>
+</html>
