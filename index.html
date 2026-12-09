@@ -16,7 +16,11 @@ body{background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothi
 a{color:inherit}
 :focus-visible{outline:3px solid var(--amber);outline-offset:3px}
 .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-header{padding:64px 0 48px;border-bottom:1px solid var(--line)}
+/* Hero background: original chart artwork. To use your own image, replace the url(...) below with a link or file name, e.g. url("hero.jpg") */
+:root{--hero-img:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='800' height='400' viewBox='0 0 800 400'%3E%3Cg stroke='%232EC4B6' stroke-opacity='.18'%3E%3Cpath d='M0 80H800M0 160H800M0 240H800M0 320H800'/%3E%3C/g%3E%3Cg fill='%232EC4B6' fill-opacity='.14'%3E%3Crect x='520' y='260' width='28' height='100'/%3E%3Crect x='560' y='210' width='28' height='150'/%3E%3Crect x='600' y='240' width='28' height='120'/%3E%3Crect x='640' y='160' width='28' height='200'/%3E%3Crect x='680' y='120' width='28' height='240'/%3E%3Crect x='720' y='90' width='28' height='270'/%3E%3C/g%3E%3Cpath d='M40 300L140 250L240 270L340 190L440 210L540 120L640 140L760 60' fill='none' stroke='%23F2B632' stroke-opacity='.4' stroke-width='3'/%3E%3C/svg%3E")}
+header{padding:64px 0 48px;border-bottom:1px solid var(--line);background:linear-gradient(90deg,var(--bg) 40%,rgba(14,26,43,.6)),var(--hero-img) right center/cover no-repeat}
+.hero{display:flex;align-items:center;gap:36px;flex-wrap:wrap}
+.photo{width:170px;height:170px;border-radius:50%;object-fit:cover;border:3px solid var(--teal);background:var(--surface);flex:none}
 h1{font-size:clamp(2.2rem,6vw,3.6rem);font-weight:700;letter-spacing:-.02em;line-height:1.1}
 .role{color:var(--teal);font-size:1.15rem;font-weight:500;margin-top:10px}
 .pitch{max-width:62ch;color:var(--muted);margin-top:18px;font-size:1.05rem}
@@ -53,7 +57,9 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:.85rem}
 <body>
 
 <header>
-  <div class="wrap">
+  <div class="wrap hero">
+    <img class="photo" src="https://github.com/JayrodRabadon.png?size=400" alt="Photo of Jayrod Rabadon" width="170" height="170">
+    <div>
     <h1>Jayrod Rabadon</h1>
     <p class="role">Power BI Developer · Business Intelligence</p>
     <p class="pitch">I turn complex sales and finance data into dashboards that leaders actually use to make decisions. Over 10 years in sales operations analytics, building BI in Power BI and ThoughtSpot.</p>
@@ -61,6 +67,7 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:.85rem}
       <a class="btn primary" href="mailto:jayrodrabadon26@gmail.com">Email me</a>
       <a class="btn" href="https://www.linkedin.com/in/jayrodrabadon/" target="_blank" rel="noopener">LinkedIn</a>
       <a class="btn" href="tel:+639989635857">+63 998 963 5857</a>
+    </div>
     </div>
   </div>
 </header>
